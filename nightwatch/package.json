@@ -1,0 +1,19 @@
+{
+  "name": "lab8",
+  "version": "1.0.0",
+  "description": "UI Testing with Nightwatch.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "nightwatch",
+    "test:chrome": "nightwatch --env chrome",
+    "test:headless": "nightwatch --env chrome --headless"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nightwatch": "^3.15.0",
+    "chromedriver": "^121.0.0"
+  }
+}

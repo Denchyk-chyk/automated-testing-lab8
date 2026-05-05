@@ -1,0 +1,16 @@
+# Залежності - ігноруються скрізь
+node_modules/
+jspm_packages/
+
+# Логи - зірочка в кінці покриває всі варіації
+*.log
+npm-debug.log*
+
+# Результати тестів
+tests_output/
+screenshots/
+
+# Системні файли та налаштування
+.vscode/
+.idea/
+.DS_Store
